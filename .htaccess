@@ -1,9 +1,23 @@
-Redirect 301 /villa-it-management/ https://inthos.id/hotel-it-services-bali/
-
+# INTHOS 2.0
 Options -Indexes
 DirectoryIndex index.html
+ErrorDocument 404 /404.html
 
-<FilesMatch "^(contact-config\.php|README\.txt)$">
+# --- Permanent redirects from v1 URLs ---
+RedirectMatch 301 ^/villa-it-management/?$ https://inthos.id/solutions/it-support-for-villas-bali/
+RedirectMatch 301 ^/hotel-it-services-bali(/|\.html)?$ https://inthos.id/solutions/it-services-for-hotels-bali/
+RedirectMatch 301 ^/hotel-cybersecurity-bali(/|\.html)?$ https://inthos.id/solutions/cybersecurity-for-hotels/
+RedirectMatch 301 ^/hotel-ai-automation(/|\.html)?$ https://inthos.id/solutions/ai-automation-for-hotels/
+RedirectMatch 301 ^/hospitality-technology-solutions(/|\.html)?$ https://inthos.id/solutions/
+RedirectMatch 301 ^/it-assessment-audit-bali\.html$ https://inthos.id/it-assessment-audit-bali/
+RedirectMatch 301 ^/README-(INTHOS-DEPLOYMENT|LANDING-PAGES)\.txt$ https://inthos.id/
+
+# --- Private files ---
+RedirectMatch 404 ^/(_src|\.git|\.github)(/|$)
+<FilesMatch "^(contact-config.*\.php|README.*|.*\.md)$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "\.(env|ini|log|sql|bak|dist|json|mjs|sh)$">
   Require all denied
 </FilesMatch>
 
@@ -13,8 +27,11 @@ DirectoryIndex index.html
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
   Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" env=HTTPS
+  <FilesMatch "\.(css|js|svg|png|jpg|webp|woff2)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
 </IfModule>
 
-<FilesMatch "\.(env|ini|log|sql|bak|dist|json)$">
-  Require all denied
-</FilesMatch>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml text/plain application/xml
+</IfModule>
