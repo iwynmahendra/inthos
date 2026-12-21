@@ -7,7 +7,7 @@ export const site = {
   url: 'https://inthos.id',
   email: 'inquiry@inthos.id',
   // WhatsApp number in international format, digits only (e.g. 62812...). Empty = WhatsApp buttons hidden.
-  whatsapp: '',
+  whatsapp: '628123867236',
   // Set true only once INTHOS confirms the initial IT assessment is offered free of charge.
   freeAssessment: false,
   location: 'Bali, Indonesia',
