@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://inthos.id/sitemap.xml

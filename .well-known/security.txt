@@ -1,0 +1,3 @@
+Contact: mailto:inquiry@inthos.id
+Preferred-Languages: en, id
+Canonical: https://inthos.id/.well-known/security.txt

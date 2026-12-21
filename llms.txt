@@ -1,0 +1,37 @@
+# INTHOS — Intelligence for Hospitality
+
+> INTHOS is a hospitality technology and IT services company based in Bali, Indonesia, serving hotels, resorts, villas, private estates, and hospitality operators.
+
+## Company
+- Name: INTHOS
+- Website: https://inthos.id/
+- Positioning: Hospitality technology, IT operations, cybersecurity, AI automation, and hospitality platforms.
+- Location and primary market: Bali, Indonesia; services may support hospitality businesses across Indonesia.
+- Contact: inquiry@inthos.id
+
+## Core divisions and services
+- INTHOS IT: Hospitality IT infrastructure, networks, Wi-Fi, servers, endpoint systems, IT support, and managed IT services.
+- IT Assessment & Audit: Assessment of hospitality IT environments, infrastructure, operational risks, gaps, and prioritized improvement roadmaps. This service sits under INTHOS IT.
+- INTHOS Secure: Cybersecurity assessment and improvement, security operations, risk reduction, and compliance support.
+- INTHOS AI: AI agents, workflow automation, and practical AI solutions for hospitality operations, sales, marketing, and guest services.
+- INTHOS OS: Hospitality technology platforms, software solutions, integrations, and digital operating systems.
+
+## Canonical website pages
+- Homepage: https://inthos.id/
+- Hospitality Technology Solutions: https://inthos.id/hospitality-technology-solutions/
+- Hospitality IT Services for Hotels and Villas: https://inthos.id/hotel-it-services-bali/
+- Hotel Cybersecurity Services: https://inthos.id/hotel-cybersecurity-bali/
+- IT Assessment & Audit: https://inthos.id/it-assessment-audit-bali/
+- Hotel AI Automation: https://inthos.id/hotel-ai-automation/
+
+## Navigation
+- Solutions: https://inthos.id/#solutions
+- Services: https://inthos.id/hospitality-technology-solutions/
+- Contact: https://inthos.id/#contact
+
+## Sitemap and crawling
+- XML sitemap: https://inthos.id/sitemap.xml
+- Robots instructions: https://inthos.id/robots.txt
+
+## Contact
+- Email: inquiry@inthos.id

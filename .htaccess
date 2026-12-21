@@ -1,0 +1,20 @@
+Redirect 301 /villa-it-management/ https://inthos.id/hotel-it-services-bali/
+
+Options -Indexes
+DirectoryIndex index.html
+
+<FilesMatch "^(contact-config\.php|README\.txt)$">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" env=HTTPS
+</IfModule>
+
+<FilesMatch "\.(env|ini|log|sql|bak|dist|json)$">
+  Require all denied
+</FilesMatch>
