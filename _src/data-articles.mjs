@@ -1,17 +1,17 @@
 // Insights articles. Status "draft" articles are published with a review note until INTHOS approves them.
 export const articles = [
 {
-  slug: 'why-hotels-in-bali-need-strong-it-infrastructure', topic: 'IT Infrastructure', date: '2026-12-21', minutes: 6,
-  title: 'Why Every Hotel in Bali Needs a Strong IT Infrastructure',
-  seoTitle: 'Why Every Hotel in Bali Needs Strong IT Infrastructure | INTHOS',
-  description: 'How network, Wi-Fi, servers and support affect guest experience and operations in Bali hotels, and practical steps to build reliable hotel IT infrastructure.',
-  intro: 'In a Bali hotel, almost every guest touchpoint depends on IT: the booking that arrives through a channel manager, check-in on the PMS, the key card, the Wi-Fi password, the dinner bill on the POS. When infrastructure is weak, problems surface at the worst moments.',
+  slug: 'why-hotels-need-strong-it-infrastructure', topic: 'IT Infrastructure', date: '2026-12-21', minutes: 6,
+  title: 'Why Every Hotel Needs a Strong IT Infrastructure',
+  seoTitle: 'Why Every Hotel Needs Strong Hospitality IT Infrastructure | INTHOS',
+  description: 'How network, Wi-Fi, servers and support affect guest experience and hotel operations, and practical steps to build reliable hospitality IT infrastructure.',
+  intro: 'In any hotel, almost every guest touchpoint depends on IT: the booking that arrives through a channel manager, check-in on the PMS, the key card, the Wi-Fi password, the dinner bill on the POS. When infrastructure is weak, problems surface at the worst moments.',
   body: `<h2>IT is now part of the guest experience</h2>
 <p>Guests rarely praise a hotel for its network, but they notice immediately when it fails. Slow Wi-Fi is one of the most common complaints in online reviews, and remote workers increasingly choose properties based on connectivity. Behind the scenes, reservations, housekeeping, F&amp;B and finance all rely on systems that need a stable network to function.</p>
-<h2>Challenges specific to Bali properties</h2>
+<h2>Challenges for resort and villa properties</h2>
 <ul><li><b>Spread-out layouts.</b> Villas, pavilions, gardens and pool areas are hard to cover with Wi-Fi designed for a single building.</li>
-<li><b>Power and connectivity interruptions.</b> Storms and outages make UPS protection, backup internet links and failover more important.</li>
-<li><b>Heat and humidity.</b> Network equipment in poorly ventilated cabinets fails earlier.</li>
+<li><b>Power and connectivity interruptions.</b> In resort destinations, storms and outages make UPS protection, backup internet links and failover more important.</li>
+<li><b>Heat and humidity.</b> In tropical locations, network equipment in poorly ventilated cabinets fails earlier.</li>
 <li><b>Layered history.</b> Many properties have been extended or renovated several times, with equipment from different contractors and little documentation.</li></ul>
 <h2>The building blocks of strong hotel IT</h2>
 <h3>1. A documented, segmented network</h3>
@@ -30,7 +30,7 @@ export const articles = [
 <li>Check that backups run and that a restore has been tested recently.</li>
 <li>Confirm that guest and business networks are separated.</li>
 <li>Agree a maintenance schedule rather than relying on reactive fixes.</li></ol>`,
-  links: [['/solutions/it-services-for-hotels-bali/', 'IT Services for Hotels in Bali'], ['/it-assessment-audit-bali/', 'IT Assessment & Audit'], ['/inthos-it/', 'INTHOS IT']],
+  links: [['/solutions/hotel-it-services/', 'Hotel IT Services'], ['/solutions/it-assessment-audit/', 'IT Assessment & Audit'], ['/inthos-it/', 'INTHOS IT']],
 },
 {
   slug: 'top-cybersecurity-risks-hotels-villas', topic: 'Cybersecurity', date: '2026-12-21', minutes: 7,
@@ -51,7 +51,7 @@ export const articles = [
 <h3>10. No incident plan</h3><p>Without a plan, teams lose valuable time deciding who to call. <b>Reduce it:</b> a short incident response plan with roles and contacts.</p>
 <h2>Where to start</h2>
 <div class="callout"><p>If you do only three things this quarter: turn on MFA for every account, separate guest and business networks, and test a restore from backup.</p></div>`,
-  links: [['/solutions/cybersecurity-for-hotels/', 'Cybersecurity for Hotels'], ['/inthos-secure/', 'INTHOS SECURE'], ['/it-assessment-audit-bali/', 'IT Assessment & Audit']],
+  links: [['/solutions/cybersecurity-for-hotels/', 'Cybersecurity for Hotels'], ['/inthos-secure/', 'INTHOS SECURE'], ['/solutions/it-assessment-audit/', 'IT Assessment & Audit']],
 },
 {
   slug: 'whatsapp-ai-hotel-guest-communication', topic: 'AI', date: '2026-12-21', minutes: 6,
@@ -115,7 +115,7 @@ export const articles = [
 <h3>Management and monitoring</h3><p>Cloud-managed systems allow problems to be spotted and fixed remotely, often before guests notice.</p>
 <h2>Questions to ask your provider</h2>
 <ol><li>Has a site survey been done, and can we see the coverage plan?</li><li>How many concurrent users is the design built for?</li><li>Are guest, staff and device networks separated?</li><li>How is the network monitored, and who responds to alerts?</li><li>What happens when the main internet link fails?</li></ol>`,
-  links: [['/solutions/it-services-for-hotels-bali/', 'IT Services for Hotels in Bali'], ['/solutions/it-support-for-villas-bali/', 'IT Support for Villas in Bali'], ['/inthos-it/', 'INTHOS IT']],
+  links: [['/solutions/hotel-it-services/', 'Hotel IT Services'], ['/solutions/villa-it-support/', 'IT Support for Luxury Villas'], ['/inthos-it/', 'INTHOS IT']],
 },
 {
   slug: 'microsoft-365-security-hospitality', topic: 'Cybersecurity', date: '2026-12-21', minutes: 7,
@@ -154,7 +154,7 @@ export const articles = [
 <ol><li>Fewer disruptions to guests and operations.</li><li>Clearer budgets and planned investment.</li><li>Better security through consistent maintenance.</li><li>Less dependence on one person's knowledge.</li></ol>
 <h2>Evaluating a provider</h2>
 <ul><li>Do they understand hospitality systems and operating hours?</li><li>Is the scope clearly defined, including what is not included?</li><li>How do they report on the health of your systems?</li><li>How do they handle handover if you change provider?</li></ul>`,
-  links: [['/inthos-it/', 'INTHOS IT'], ['/solutions/it-services-for-hotels-bali/', 'IT Services for Hotels in Bali'], ['/services/', 'Managed IT packages']],
+  links: [['/inthos-it/', 'INTHOS IT'], ['/solutions/hotel-it-services/', 'Hotel IT Services'], ['/services/', 'Managed IT packages']],
 },
 {
   slug: 'digital-transformation-villas-resorts', topic: 'Digital', date: '2026-12-21', minutes: 6,
@@ -172,7 +172,7 @@ export const articles = [
 <h3>5. Data and reporting</h3><p>Dashboards that show occupancy, revenue and costs without manual spreadsheets.</p>
 <h2>A phased approach</h2>
 <ol><li>Assess current systems, processes and pain points.</li><li>Prioritise changes by impact and effort.</li><li>Fix foundations first: reliable infrastructure and security.</li><li>Implement in phases and measure results.</li><li>Train staff and refine.</li></ol>`,
-  links: [['/inthos-os/', 'INTHOS OS'], ['/solutions/hospitality-technology-consulting/', 'Hospitality Technology Consulting'], ['/solutions/it-support-for-villas-bali/', 'IT Support for Villas in Bali']],
+  links: [['/inthos-os/', 'INTHOS OS'], ['/solutions/hospitality-technology-consulting/', 'Hospitality Technology Consulting'], ['/solutions/villa-it-support/', 'IT Support for Luxury Villas']],
 },
 {
   slug: 'integrate-pms-pos-crm-systems', topic: 'Integration', date: '2026-12-21', minutes: 6,

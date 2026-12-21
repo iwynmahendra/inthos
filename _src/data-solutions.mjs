@@ -3,14 +3,14 @@ import { rel } from './data-divisions.mjs';
 const T = (p) => [['/solutions/', 'Solutions'], ...p];
 export const solutionPages = [
 {
-  path: '/solutions/it-services-for-hotels-bali/', division: 'it', service: 'Managed IT',
-  title: 'IT Services for Hotels in Bali | Managed Hotel IT Support | INTHOS',
-  description: 'Hotel IT services in Bali: managed IT support, hotel Wi-Fi, firewalls and networking, servers and cloud, Microsoft 365, PMS and POS integration, CCTV and IT maintenance contracts.',
-  trail: T([['/solutions/it-services-for-hotels-bali/', 'IT Services for Hotels in Bali']]), kicker: 'Hotel IT Support Bali',
-  h1: 'IT services for hotels and resorts in Bali.',
-  lead: 'Managed hotel IT, infrastructure and support from a Bali-based hospitality technology partner, so your systems, staff and guests stay connected.',
+  path: '/solutions/hotel-it-services/', division: 'it', service: 'Managed IT',
+  title: 'Hotel IT Services | Managed Hotel IT & Technology Management | INTHOS',
+  description: 'Hotel IT services and hotel technology management: managed IT support, hotel Wi-Fi, firewalls and networking, servers and cloud, Microsoft 365, PMS and POS integration, CCTV and IT maintenance contracts.',
+  trail: T([['/solutions/hotel-it-services/', 'Hotel IT Services']]), kicker: 'Hotel IT Services',
+  h1: 'Hotel IT services and hospitality IT infrastructure.',
+  lead: 'Managed hotel IT, infrastructure and support from a hospitality-focused technology partner, so your systems, staff and guests stay connected.',
   cta: 'Request Hotel IT Assessment', waText: 'Hello INTHOS, I would like a hotel IT assessment.',
-  problem: { h: 'Hotel IT has to work around the clock.', body: '<p>A hotel depends on dozens of connected systems: the PMS at reception, POS in every outlet, guest Wi-Fi, door locks, CCTV, back-office PCs and Microsoft 365. When one fails, guests and staff feel it immediately.</p><p>INTHOS provides hotel IT support in Bali built around hospitality operations, combining proactive maintenance, documented infrastructure and responsive help when issues arise.</p>' },
+  problem: { h: 'Hotel IT has to work around the clock.', body: '<p>A hotel depends on dozens of connected systems: the PMS at reception, POS in every outlet, guest Wi-Fi, door locks, CCTV, back-office PCs and Microsoft 365. When one fails, guests and staff feel it immediately.</p><p>INTHOS provides hotel IT services built around hospitality operations, combining proactive maintenance, documented infrastructure and responsive help when issues arise.</p>' },
   featuresH: 'Hotel IT services we provide',
   features: [
     ['Hotel IT infrastructure', 'Design, documentation and lifecycle management of your core IT.'],
@@ -31,20 +31,20 @@ export const solutionPages = [
   ],
   related: [rel.audit, rel.cyber, rel.multi],
   faqs: [
-    ['Do you support hotels outside Bali?', 'INTHOS is based in Bali and primarily serves properties on the island. Support for properties elsewhere in Indonesia can be discussed, often through remote support combined with planned site visits.'],
+    ['Do you support hotels in different countries?', 'Yes. Monitoring, helpdesk, Microsoft 365, security and much of the network management can be delivered remotely. INTHOS is headquartered in Bali, where on-site support is available; on-site arrangements elsewhere are confirmed for each project.'],
     ['What does a hotel IT maintenance contract include?', 'Scope is agreed per property and can include monitoring, preventive maintenance, helpdesk support, vendor coordination and reporting. INTHOS does not publish fixed service levels; they are defined in each proposal.'],
     ['Can you take over from our current IT provider?', 'Yes. INTHOS starts with a handover review of documentation, credentials and systems to make the transition safe and orderly.'],
   ],
 },
 {
-  path: '/solutions/it-support-for-villas-bali/', division: 'it', service: 'Network & Wi-Fi',
-  title: 'IT Support for Villas in Bali | Villa Wi-Fi, CCTV & Smart Home | INTHOS',
-  description: 'Villa IT support in Bali: reliable Wi-Fi and networking, internet connectivity, CCTV and security, smart home technology, troubleshooting and multi-villa IT support.',
-  trail: T([['/solutions/it-support-for-villas-bali/', 'IT Support for Villas in Bali']]), kicker: 'Villa IT Support Bali',
-  h1: 'IT support for villas and private estates in Bali.',
+  path: '/solutions/villa-it-support/', division: 'it', service: 'Network & Wi-Fi',
+  title: 'IT Support for Luxury Villas | AI & Technology Solutions for Villas | INTHOS',
+  description: 'IT support for luxury villas and villa management companies: reliable Wi-Fi and networking, internet connectivity, CCTV and security, smart home technology, troubleshooting and multi-villa IT support.',
+  trail: T([['/solutions/villa-it-support/', 'IT Support for Luxury Villas']]), kicker: 'Luxury Villa Technology',
+  h1: 'IT support for luxury villas and private estates.',
   lead: 'Guests expect villa Wi-Fi, entertainment and security to simply work. INTHOS keeps villa technology reliable for owners, managers and their guests.',
   cta: 'Request Villa IT Consultation', waText: 'Hello INTHOS, I would like to discuss IT support for my villa.',
-  problem: { h: 'Villa guests judge the Wi-Fi in the first hour.', body: '<p>Many guests work remotely or stream entertainment, and a weak signal by the pool or in a bedroom quickly becomes a review. Villas also rely on CCTV, smart devices and internet links that are often installed by different contractors with little documentation.</p><p>INTHOS provides IT support for villas in Bali that covers the whole property: networks, connectivity, security systems and the smart technology guests interact with.</p>' },
+  problem: { h: 'Villa guests judge the Wi-Fi in the first hour.', body: '<p>Many guests work remotely or stream entertainment, and a weak signal by the pool or in a bedroom quickly becomes a review. Villas also rely on CCTV, smart devices and internet links that are often installed by different contractors with little documentation.</p><p>INTHOS provides IT support for villas that covers the whole property: networks, connectivity, security systems and the smart technology guests interact with.</p>' },
   featuresH: 'Villa technology services',
   features: [
     ['Villa Wi-Fi & networking', 'Whole-property coverage including pools, gardens and guest rooms.'],
@@ -70,7 +70,7 @@ export const solutionPages = [
 },
 {
   path: '/solutions/cybersecurity-for-hotels/', division: 'secure', service: 'Cybersecurity',
-  title: 'Cybersecurity for Hotels | Hotel Cybersecurity Services in Bali | INTHOS',
+  title: 'Hotel Cybersecurity Solutions | Hospitality Cybersecurity | INTHOS',
   description: 'Hotel cybersecurity services: risk assessment, Microsoft 365 security, firewall protection, endpoint security, network segmentation, vulnerability management, incident response and security awareness.',
   trail: T([['/solutions/cybersecurity-for-hotels/', 'Cybersecurity for Hotels']]), kicker: 'Hotel Cybersecurity',
   h1: 'Cybersecurity for hotels and hospitality businesses.',
@@ -103,7 +103,7 @@ export const solutionPages = [
 },
 {
   path: '/solutions/ai-automation-for-hotels/', division: 'ai', service: 'AI & Automation',
-  title: 'AI Automation for Hotels | AI Guest Communication & Hotel AI Agents | INTHOS',
+  title: 'AI Automation for Hospitality | Hotel Workflow Automation & AI Agents | INTHOS',
   description: 'AI automation for hotels: AI guest communication, reservation assistant, AI concierge, sales and marketing assistants, operations automation and PMS/CRM integration.',
   trail: T([['/solutions/ai-automation-for-hotels/', 'AI Automation for Hotels']]), kicker: 'AI Automation for Hotels',
   h1: 'AI automation for hotels that your team can trust.',
@@ -129,19 +129,19 @@ export const solutionPages = [
   related: [rel.waVilla, rel.services, rel.consult],
   faqs: [
     ['Is guest data safe with an AI assistant?', 'INTHOS designs assistants to collect only the data needed, uses providers with appropriate data processing terms and applies access controls. Data handling is documented for each project.'],
-    ['What languages can the assistant handle?', 'Modern AI models handle many languages, including English and Bahasa Indonesia. INTHOS tests the languages that matter to your guests before launch.'],
+    ['What languages can the assistant handle?', 'Modern AI models handle many languages, including English, Bahasa Indonesia, Chinese and major European languages. INTHOS tests the languages that matter to your guests before launch.'],
     ['How long does implementation take?', 'Timelines depend on channels, integrations and content. INTHOS proposes a phased plan after an initial workshop.'],
   ],
 },
 {
   path: '/solutions/whatsapp-ai-for-villas/', division: 'ai', service: 'WhatsApp AI Assistant',
-  title: 'WhatsApp AI for Villas | AI Guest & Booking Assistant in Bali | INTHOS',
+  title: 'WhatsApp AI Assistant for Hotels & Villas | AI Guest & Booking Assistant | INTHOS',
   description: 'WhatsApp AI assistant for villas: 24/7 automated guest enquiries, booking enquiry management, property information, multilingual communication, lead qualification and staff escalation.',
   trail: T([['/solutions/whatsapp-ai-for-villas/', 'WhatsApp AI for Villas']]), kicker: 'WhatsApp AI Assistant',
   h1: 'WhatsApp AI for villas: answer every guest, any time.',
   lead: 'Most villa guests and prospects message on WhatsApp. An INTHOS AI assistant replies instantly with approved information, qualifies booking enquiries and passes conversations to your team when needed.',
   cta: 'Request WhatsApp AI Demo', waText: 'Hello INTHOS, I would like a WhatsApp AI demo for my villa.',
-  problem: { h: 'Enquiries arrive while your team sleeps.', body: '<p>Prospective guests in Europe, Australia and Asia message at all hours. A slow reply can mean a lost booking, and the same questions about location, transfers, rates and amenities arrive again and again.</p><p>A WhatsApp AI assistant handles those first conversations immediately and consistently, then hands over the qualified enquiry to your reservations or villa manager.</p>' },
+  problem: { h: 'Enquiries arrive while your team sleeps.', body: '<p>Prospective guests in different time zones message at all hours. A slow reply can mean a lost booking, and the same questions about location, transfers, rates and amenities arrive again and again.</p><p>A WhatsApp AI assistant handles those first conversations immediately and consistently, then hands over the qualified enquiry to your reservations or villa manager.</p>' },
   featuresH: 'What the WhatsApp AI assistant does',
   features: [
     ['24/7 automated guest enquiries', 'Immediate replies to common questions, day and night.'],
@@ -198,7 +198,7 @@ export const solutionPages = [
 },
 {
   path: '/solutions/hospitality-technology-consulting/', division: null, service: 'Technology Consulting',
-  title: 'Hospitality Technology Consulting in Bali | IT Strategy & AI Roadmaps | INTHOS',
+  title: 'Hospitality Technology Consulting | IT Strategy & AI Roadmaps | INTHOS',
   description: 'Hospitality technology consulting: IT strategy, digital transformation, technology assessment, infrastructure planning, cybersecurity strategy, AI adoption roadmaps and PMS integration consulting.',
   trail: T([['/solutions/hospitality-technology-consulting/', 'Hospitality Technology Consulting']]), kicker: 'Technology Consulting',
   h1: 'Hospitality technology consulting for owners and operators.',
@@ -222,10 +222,10 @@ export const solutionPages = [
   ],
 },
 {
-  path: '/it-assessment-audit-bali/', division: 'it', service: 'IT Assessment',
-  title: 'IT Assessment & Audit for Hotels and Villas in Bali | INTHOS IT',
-  description: 'Hospitality IT assessment and audit in Bali: infrastructure, network and Wi-Fi, cybersecurity, backup and recovery, systems and vendors, IT governance and a prioritised roadmap.',
-  trail: [['/inthos-it/', 'INTHOS IT'], ['/it-assessment-audit-bali/', 'IT Assessment & Audit']], kicker: 'INTHOS IT · Assessment & Audit',
+  path: '/solutions/it-assessment-audit/', division: 'it', service: 'IT Assessment',
+  title: 'Hotel IT Assessment & Audit | Hospitality IT Infrastructure Review | INTHOS',
+  description: 'Hospitality IT assessment and audit: infrastructure, network and Wi-Fi, cybersecurity, backup and recovery, systems and vendors, IT governance and a prioritised roadmap.',
+  trail: T([['/solutions/it-assessment-audit/', 'IT Assessment & Audit']]), kicker: 'INTHOS IT · Assessment & Audit',
   h1: 'Know where your IT stands. Make better technology decisions.',
   lead: 'INTHOS IT Assessment & Audit gives hospitality leaders a structured view of technology health, operational risks, gaps and investment priorities, before committing to major changes.',
   cta: 'Request an IT Assessment', waText: 'Hello INTHOS, I would like to request an IT assessment.',
@@ -253,5 +253,34 @@ export const solutionPages = [
     ['Is this a formal compliance certification?', 'No. An INTHOS IT assessment is a scoped advisory review, not a certification or legal compliance opinion.'],
     ['Who should request an IT audit?', 'Hotel owners, General Managers, EAMs, IT Managers and villa operators can request an assessment when planning upgrades, reviewing risk, changing providers or improving governance.'],
   ],
+},
+];
+
+// Regional page for the first commercial market. Bali is a market, not the brand identity.
+export const locationPages = [
+{
+  path: '/locations/bali/', division: null, service: 'IT Assessment',
+  title: 'Hospitality Technology Services in Bali | Hotel IT, Cybersecurity & AI | INTHOS',
+  description: 'INTHOS in Bali: on-site hotel IT services, villa IT support, hospitality cybersecurity and AI automation for hotels, resorts and villas across Bali.',
+  trail: [['/locations/bali/', 'INTHOS in Bali']], kicker: 'Regional services · Bali, Indonesia',
+  h1: 'Hospitality technology services in Bali.',
+  lead: 'INTHOS is headquartered in Bali, where we provide on-site and remote IT, cybersecurity and AI services for hotels, resorts, villas and villa management companies.',
+  cta: 'Get a Free IT Assessment', waText: 'Hello INTHOS, I would like to discuss technology for my property in Bali.',
+  problem: { kicker: 'Why local matters', h: 'On-site support where our team is based.', body: '<p>Bali properties face particular technology conditions: spread-out villa and resort layouts, outdoor areas that need coverage, power and connectivity interruptions during storms, and heat and humidity that shorten equipment life.</p><p>Because INTHOS is headquartered in Bali, properties on the island can combine remote monitoring and helpdesk with on-site visits for installations, surveys and hands-on support.</p>' },
+  featuresH: 'Services available in Bali',
+  features: [
+    ['Hotel IT services', 'Managed IT, helpdesk and maintenance for hotels and resorts.'],
+    ['Villa IT support', 'Whole-villa Wi-Fi, CCTV, smart home and connectivity.'],
+    ['On-site Wi-Fi surveys', 'Coverage planning for rooms, pools, gardens and public areas.'],
+    ['Hospitality cybersecurity', 'Assessments, Microsoft 365 security and network segmentation.'],
+    ['WhatsApp AI assistants', 'Automated guest and booking enquiries for villas and hotels.'],
+    ['Free IT assessment', 'A structured first review of your property technology.'],
+  ],
+  related: [['/solutions/hotel-it-services/', 'Hotel IT Services', 'Managed IT, networks and support for hotels and resorts.'], ['/solutions/villa-it-support/', 'IT Support for Luxury Villas', 'Reliable Wi-Fi, CCTV and technology care for villas.'], ['/solutions/whatsapp-ai-for-villas/', 'WhatsApp AI for Villas', 'Automated answers to guest and booking enquiries.']],
+  faqs: [
+    ['Which areas of Bali do you cover on site?', 'INTHOS supports properties across Bali. Travel and scheduling for on-site visits are confirmed when we scope each engagement.'],
+    ['Do you also work with properties outside Bali?', 'Yes. INTHOS works with hospitality businesses in other markets through remote delivery, with on-site arrangements confirmed for each project.'],
+  ],
+  contactH: 'Talk to INTHOS in Bali.',
 },
 ];

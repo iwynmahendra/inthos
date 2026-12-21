@@ -44,14 +44,14 @@ export const divisions = [
 ];
 
 export const solutionLinks = [
-  ['/solutions/it-services-for-hotels-bali/', 'IT Services for Hotels in Bali', 'Managed hotel IT, Wi-Fi, networks and support'],
-  ['/solutions/it-support-for-villas-bali/', 'IT Support for Villas in Bali', 'Wi-Fi, CCTV and technology care for villas'],
+  ['/solutions/hotel-it-services/', 'Hotel IT Services', 'Managed hotel IT, Wi-Fi, networks and support'],
+  ['/solutions/villa-it-support/', 'IT Support for Luxury Villas', 'Wi-Fi, CCTV and technology care for villas'],
   ['/solutions/cybersecurity-for-hotels/', 'Cybersecurity for Hotels', 'Protect systems, staff and guest data'],
   ['/solutions/ai-automation-for-hotels/', 'AI Automation for Hotels', 'Practical AI for guests, sales and operations'],
   ['/solutions/whatsapp-ai-for-villas/', 'WhatsApp AI for Villas', 'Automated guest and booking enquiries'],
   ['/solutions/multi-property-it-management/', 'Multi-Property IT Management', 'One standard across every property'],
   ['/solutions/hospitality-technology-consulting/', 'Hospitality Technology Consulting', 'Strategy, assessment and roadmaps'],
-  ['/it-assessment-audit-bali/', 'IT Assessment & Audit', 'Independent review of your IT environment'],
+  ['/solutions/it-assessment-audit/', 'IT Assessment & Audit', 'Independent review of your IT environment'],
 ];
 
 function header(current) {
@@ -61,7 +61,7 @@ function header(current) {
   const cur = (p) => (current === p ? ' aria-current="page"' : '');
   return `<a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="container nav">
-<a class="brand" href="/" aria-label="INTHOS home">${brandMark}<span>INTHOS<small>INTELLIGENCE FOR HOSPITALITY</small></span></a>
+<a class="brand" href="/" aria-label="INTHOS home">${brandMark}<span>INTHOS<small>HOSPITALITY TECHNOLOGY PARTNER</small></span></a>
 <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav"><span></span></button>
 <ul class="nav-links" id="primary-nav">
 ${dd('Divisions', divItems)}
@@ -80,15 +80,14 @@ function footer() {
   const wa = waLink();
   return `<footer class="site-footer"><div class="container">
 <div class="footer-grid">
-<div><a class="brand" href="/">${brandMark}<span>INTHOS<small>INTELLIGENCE FOR HOSPITALITY</small></span></a>
-<p style="margin-top:18px;max-width:330px">Integrated IT infrastructure, cybersecurity, AI automation and digital platforms for hotels, resorts, villas, restaurants and hospitality groups.</p>
-<p>Based in Bali, Indonesia.<br><a href="mailto:${site.email}">${site.email}</a>${wa ? `<br><a href="${wa}" rel="noopener">WhatsApp INTHOS</a>` : ''}</p></div>
+<div><a class="brand" href="/">${brandMark}<span>INTHOS<small>HOSPITALITY TECHNOLOGY PARTNER</small></span></a>
+<p style="margin-top:18px;max-width:330px">Connecting IT infrastructure, cybersecurity and AI to transform hospitality. Technology solutions for hotels, resorts, villas and hospitality groups worldwide.</p>
+<p>Headquartered in Bali, Indonesia.<br><a href="mailto:${site.email}">${site.email}</a>${wa ? `<br><a href="${wa}" rel="noopener">WhatsApp INTHOS</a>` : ''}</p></div>
 <div><h4>Divisions</h4><ul>${divisions.map((d) => `<li><a href="${d.slug}">${d.name}</a></li>`).join('')}</ul></div>
-<div><h4>Solutions</h4><ul>${solutionLinks.slice(0, 4).map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul></div>
-<div><h4>More solutions</h4><ul>${solutionLinks.slice(4).map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul></div>
-<div><h4>Company</h4><ul><li><a href="/services/">Services &amp; Packages</a></li><li><a href="/use-cases/">Use Cases</a></li><li><a href="/insights/">Insights</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+<div class="footer-sol"><h4>Solutions</h4><ul>${solutionLinks.map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul></div>
+<div><h4>Company</h4><ul><li><a href="/services/">Services &amp; Packages</a></li><li><a href="/use-cases/">Use Cases</a></li><li><a href="/insights/">Insights</a></li><li><a href="/locations/bali/">INTHOS in Bali</a></li><li><a href="/contact/">Contact</a></li><li><a href="/contact/?service=IT+Assessment">${assessmentLabel()}</a></li></ul></div>
 </div>
-<div class="footer-bottom"><span>© <span id="year">${new Date().getFullYear()}</span> INTHOS. Intelligence for Hospitality.</span><span>Hospitality technology · Bali, Indonesia</span></div>
+<div class="footer-bottom"><span>© <span id="year">${new Date().getFullYear()}</span> INTHOS. Your Hospitality Technology Partner.</span><span>Hospitality technology, cybersecurity &amp; AI · Serving clients internationally</span></div>
 </div></footer>
 ${wa ? `<a class="wa-float" href="${wa}" target="_blank" rel="noopener" aria-label="Chat with INTHOS on WhatsApp">${waIcon}</a>` : ''}`;
 }
@@ -100,9 +99,9 @@ export const orgSchema = {
   url: site.url + '/',
   logo: site.url + '/favicon.svg',
   email: site.email,
-  slogan: 'Intelligence for Hospitality.',
-  description: 'INTHOS provides integrated IT infrastructure, cybersecurity, AI automation and digital technology solutions for hotels, resorts, villas, restaurants and hospitality groups.',
-  areaServed: [{ '@type': 'AdministrativeArea', name: 'Bali' }, { '@type': 'Country', name: 'Indonesia' }],
+  slogan: 'Your Hospitality Technology Partner.',
+  description: 'INTHOS is an international hospitality technology, cybersecurity and AI solutions partner for hotels, resorts, villas, hotel groups and hospitality management companies.',
+  knowsAbout: ['Hospitality technology solutions', 'Hotel IT services', 'Hospitality IT infrastructure', 'Hotel cybersecurity', 'Microsoft 365 security for hotels', 'AI automation for hospitality', 'WhatsApp AI assistant for hotels', 'Hotel workflow automation', 'Hospitality digital transformation'],
 };
 
 export function breadcrumbs(trail) {
@@ -196,7 +195,8 @@ export function contactSection({ id = 'contact', h = "Let's discuss your propert
 <ul class="contact-points">
 <li><span class="icon">${icons.mail}</span><div><b>Email</b><a href="mailto:${site.email}">${site.email}</a></div></li>
 ${wa ? `<li><span class="icon">${icons.chat}</span><div><b>WhatsApp</b><a href="${wa}" target="_blank" rel="noopener">Message our team</a></div></li>` : ''}
-<li><span class="icon">${icons.pin}</span><div><b>Location</b>Bali, Indonesia. Serving hospitality businesses across Indonesia.</div></li>
+<li><span class="icon">${icons.pin}</span><div><b>Headquarters</b>Bali, Indonesia. On-site support available in Bali.</div></li>
+<li><span class="icon">${icons.globe}</span><div><b>International clients</b>Remote delivery for hospitality businesses in other markets. On-site availability is confirmed for each project.</div></li>
 </ul></div>
 ${enquiryForm({ id: id + '-form', service, cta })}
 </div></section>`;
@@ -214,5 +214,4 @@ export const serviceSchema = ({ name, description, path, serviceType }) => ({
   serviceType: serviceType || name,
   url: abs(path),
   provider: { '@id': site.url + '/#organization' },
-  areaServed: [{ '@type': 'AdministrativeArea', name: 'Bali' }, { '@type': 'Country', name: 'Indonesia' }],
 });

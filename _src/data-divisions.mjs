@@ -1,13 +1,13 @@
 // The four INTHOS divisions.
 const rel = {
-  hotelsIT: ['/solutions/it-services-for-hotels-bali/', 'IT Services for Hotels in Bali', 'Managed IT, networks and support for hotels and resorts.'],
-  villasIT: ['/solutions/it-support-for-villas-bali/', 'IT Support for Villas in Bali', 'Reliable Wi-Fi, CCTV and technology care for villas.'],
+  hotelsIT: ['/solutions/hotel-it-services/', 'Hotel IT Services', 'Managed IT, networks and support for hotels and resorts.'],
+  villasIT: ['/solutions/villa-it-support/', 'IT Support for Luxury Villas', 'Reliable Wi-Fi, CCTV and technology care for villas.'],
   cyber: ['/solutions/cybersecurity-for-hotels/', 'Cybersecurity for Hotels', 'Reduce risk across systems, staff and guest data.'],
   ai: ['/solutions/ai-automation-for-hotels/', 'AI Automation for Hotels', 'Practical AI for guests, sales and operations.'],
   waVilla: ['/solutions/whatsapp-ai-for-villas/', 'WhatsApp AI for Villas', 'Automated answers to guest and booking enquiries.'],
   multi: ['/solutions/multi-property-it-management/', 'Multi-Property IT Management', 'One technology standard across every property.'],
   consult: ['/solutions/hospitality-technology-consulting/', 'Hospitality Technology Consulting', 'Strategy, assessments and technology roadmaps.'],
-  audit: ['/it-assessment-audit-bali/', 'IT Assessment & Audit', 'An independent baseline of your IT environment.'],
+  audit: ['/solutions/it-assessment-audit/', 'IT Assessment & Audit', 'An independent baseline of your IT environment.'],
   services: ['/services/', 'Services & Packages', 'Indicative packages for every division.'],
 };
 export { rel };
@@ -15,8 +15,8 @@ export { rel };
 export const divisionPages = [
 {
   path: '/inthos-it/', division: 'it', service: 'Managed IT',
-  title: 'INTHOS IT | Hospitality IT & Infrastructure Solutions in Bali',
-  description: 'Managed IT services, hotel IT outsourcing, enterprise Wi-Fi, networks, servers, Microsoft 365 and PMS/POS integration for hotels, resorts and villas in Bali.',
+  title: 'INTHOS IT | Hospitality IT Infrastructure & Hotel IT Services',
+  description: 'Managed IT services, hotel IT outsourcing, enterprise Wi-Fi, networks, servers, Microsoft 365 and PMS/POS integration for hotels, resorts, villas and hotel groups.',
   trail: [['/inthos-it/', 'INTHOS IT']], kicker: 'Hospitality IT & Infrastructure',
   h1: 'Reliable technology infrastructure for seamless hospitality operations.',
   lead: 'INTHOS IT designs, supports and manages the networks, systems and devices that hotels, resorts and villas depend on every day, from front office to back of house.',
@@ -48,13 +48,13 @@ export const divisionPages = [
   related: [rel.hotelsIT, rel.villasIT, rel.audit],
   faqs: [
     ['Can INTHOS replace or support our in-house IT team?', 'Both. INTHOS can act as your outsourced IT department or work alongside existing IT staff with additional support, projects and specialist skills. The model is agreed during discovery.'],
-    ['Do you provide on-site support in Bali?', 'INTHOS is based in Bali and supports hospitality properties on the island with a mix of remote and on-site support. Coverage and response arrangements are confirmed in each proposal.'],
+    ['Do you provide on-site support?', 'INTHOS is headquartered in Bali, where on-site support is available. For properties in other locations, INTHOS delivers remotely and confirms on-site arrangements for each project. Coverage and response arrangements are defined in each proposal.'],
     ['Do you work with our existing PMS and POS vendors?', 'Yes. INTHOS supports the infrastructure, connectivity and coordination around your existing PMS and POS systems and works with the vendors who provide them.'],
   ],
 },
 {
   path: '/inthos-secure/', division: 'secure', service: 'Cybersecurity',
-  title: 'INTHOS SECURE | Cybersecurity for Hotels, Resorts & Villas',
+  title: 'INTHOS SECURE | Hospitality Cybersecurity & Microsoft 365 Security for Hotels',
   description: 'Cybersecurity assessments, Microsoft 365 and Entra ID security, endpoint protection, firewalls, network segmentation and security awareness for hospitality businesses.',
   trail: [['/inthos-secure/', 'INTHOS SECURE']], kicker: 'Cybersecurity & Business Protection',
   h1: 'Protect your hospitality business, digital assets and guest information.',
@@ -94,8 +94,8 @@ export const divisionPages = [
 },
 {
   path: '/inthos-ai/', division: 'ai', service: 'AI & Automation',
-  title: 'INTHOS AI | AI Agents & Automation for Hotels and Villas',
-  description: 'WhatsApp AI guest assistants, AI reservation and sales assistants, n8n workflow automation and custom AI agents for hotels, villas and hospitality groups in Bali.',
+  title: 'INTHOS AI | AI Automation for Hospitality & WhatsApp AI for Hotels',
+  description: 'WhatsApp AI guest assistants, AI reservation and sales assistants, n8n workflow automation and custom AI agents for hotels, resorts, villas and hospitality groups.',
   trail: [['/inthos-ai/', 'INTHOS AI']], kicker: 'AI Agents & Business Automation',
   h1: 'Make your hospitality business smarter with practical AI automation.',
   lead: 'INTHOS AI builds AI assistants and automated workflows that answer guests, capture enquiries and remove repetitive administrative work, with your team in control.',
@@ -136,7 +136,7 @@ export const divisionPages = [
 },
 {
   path: '/inthos-os/', division: 'os', service: 'Digital Platforms & Integration',
-  title: 'INTHOS OS | Hospitality Digital Platforms, Websites & Integration',
+  title: 'INTHOS OS | Hospitality Digital Transformation, Platforms & Integration',
   description: 'Hotel websites, direct booking platforms, PMS, POS, channel manager and CRM integration, dashboards and custom hospitality applications from INTHOS OS.',
   trail: [['/inthos-os/', 'INTHOS OS']], kicker: 'Hospitality Digital Platforms & Integration',
   h1: 'Connected digital systems for better hospitality business management.',

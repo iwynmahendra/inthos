@@ -7,7 +7,7 @@ import { page, pageHero, ctaBand, contactSection, icons, divisions, solutionLink
 import { heroArt, industryArt } from './art.mjs';
 import { landing } from './landing.mjs';
 import { divisionPages } from './data-divisions.mjs';
-import { solutionPages } from './data-solutions.mjs';
+import { solutionPages, locationPages } from './data-solutions.mjs';
 import { articles } from './data-articles.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -32,10 +32,10 @@ const homeDivisions = divCards.map(([k, sub, p, list]) => {
 }).join('');
 
 const industries = [
-  ['hotels', 'Hotels & Resorts', 'Managed IT, Wi-Fi, security and AI for properties of every size.', '/solutions/it-services-for-hotels-bali/'],
-  ['villas', 'Villas & Private Estates', 'Whole-villa Wi-Fi, CCTV, smart home and WhatsApp AI for guest enquiries.', '/solutions/it-support-for-villas-bali/'],
-  ['restaurants', 'Restaurants & Hospitality Businesses', 'Reliable POS connectivity, networks, security and automation for F&B.', '/solutions/hospitality-technology-consulting/'],
-  ['groups', 'Hospitality Groups', 'Standardised, centrally managed IT and security across properties.', '/solutions/multi-property-it-management/'],
+  ['hotels', 'Independent Hotels & Resorts', 'Managed IT, Wi-Fi, cybersecurity and AI for hotels and resorts of every size.', '/solutions/hotel-it-services/'],
+  ['villas', 'Luxury Villas & Villa Management', 'Whole-villa connectivity, security, smart home and WhatsApp AI for guest enquiries.', '/solutions/villa-it-support/'],
+  ['groups', 'Hotel Groups & Hospitality Chains', 'Standardised, centrally managed IT and security across every property.', '/solutions/multi-property-it-management/'],
+  ['restaurants', 'Hospitality Management Companies', 'Technology strategy and management for operators running properties on behalf of owners.', '/solutions/hospitality-technology-consulting/'],
 ].map(([k, t, p, h]) => `<article class="card industry-card"><div class="art">${industryArt[k]}</div><div class="body"><h3>${t}</h3><p>${p}</p><a class="link-arrow" href="${h}">Explore solutions</a></div></article>`).join('');
 
 const challenges = [
@@ -54,7 +54,7 @@ const featured = [
   ['shield', 'Hotel Cybersecurity', 'Assessment and protection for accounts, devices and networks.', 'Lower risk to operations and guest data.', '/solutions/cybersecurity-for-hotels/', 'Explore Cybersecurity'],
   ['chat', 'WhatsApp AI Guest Assistant', 'Instant answers to routine guest questions, any time.', 'Faster replies and more time for staff.', '/solutions/whatsapp-ai-for-villas/', 'Request a Demo'],
   ['calendar', 'AI Reservation Assistant', 'Captures booking enquiries and supports your reservations team.', 'More enquiries handled without extra headcount.', '/solutions/ai-automation-for-hotels/', 'Explore AI Solutions'],
-  ['wifi', 'Hotel Network & Wi-Fi', 'Coverage and capacity designed for rooms, pools and public areas.', 'A connected stay that guests notice.', '/solutions/it-services-for-hotels-bali/', 'Improve Your Wi-Fi'],
+  ['wifi', 'Hotel Network & Wi-Fi', 'Coverage and capacity designed for rooms, pools and public areas.', 'A connected stay that guests notice.', '/solutions/hotel-it-services/', 'Improve Your Wi-Fi'],
   ['layers', 'Digital Transformation', 'Connected platforms, direct booking and management dashboards.', 'Better decisions with less manual work.', '/inthos-os/', 'Explore INTHOS OS'],
 ].map(([i, t, p, o, h, c]) => `<article class="card solution-card"><span class="icon">${icons[i]}</span><h3>${t}</h3><p>${p}</p><div class="outcome"><b>Business outcome</b>${o}</div><a class="link-arrow" href="${h}">${c}</a></article>`).join('');
 
@@ -63,7 +63,7 @@ const why = [
   ['network', 'Integrated capabilities', 'IT, cybersecurity, AI and digital platforms under one roof.'],
   ['tools', 'Practical implementation', 'Clear scope, realistic plans and solutions that teams actually use.'],
   ['chart', 'Scalable', 'From a single villa to multi-property hospitality groups.'],
-  ['pin', 'Local Bali support', 'Based in Bali, with ambitions to serve hospitality across Indonesia.'],
+  ['globe', 'International outlook', 'An international brand, headquartered in Bali, with remote delivery for clients in other markets.'],
   ['people', 'One technology partner', 'One accountable partner across multiple technology disciplines.'],
 ].map(([i, t, p]) => `<div class="why"><span class="icon">${icons[i]}</span><div><h3>${t}</h3><p>${p}</p></div></div>`).join('');
 
@@ -75,15 +75,15 @@ function articleCard(a) {
 
 const homeWa = waLink();
 const homeBody = `<section class="hero"><div class="hero-bg">${heroArt}</div><div class="container"><div class="hero-inner">
-<div class="eyebrow">Your Hospitality Technology &amp; AI Partner</div>
-<h1>Complete IT, Cybersecurity &amp; AI Solutions for Hotels and Villas.</h1>
-<p class="lead">INTHOS helps hotels, resorts, villas and hospitality groups build reliable IT infrastructure, strengthen cybersecurity and automate business operations with practical AI technology.</p>
+<div class="eyebrow">Your Hospitality Technology Partner</div>
+<h1>Technology Solutions for Hotels, Resorts and Villas Worldwide.</h1>
+<p class="lead">From reliable IT infrastructure to advanced cybersecurity and AI automation, INTHOS helps hospitality businesses operate smarter, safer and more efficiently.</p>
 <div class="hero-actions"><a class="btn" href="/contact/?service=IT+Assessment">${assessmentLabel()}</a><a class="btn btn-ghost" href="#divisions">Explore Our Solutions</a></div>
-<ul class="hero-points"><li>Based in Bali</li><li>IT · Cybersecurity · AI · Digital platforms</li><li>Single villas to hospitality groups</li></ul>
+<ul class="hero-points"><li>IT · Cybersecurity · AI · Digital platforms</li><li>Single villas to international hotel groups</li><li>Remote delivery and on-site support</li></ul>
 </div></div></section>
 
 <section class="block" id="divisions"><div class="container">
-<div class="section-head"><div class="kicker">Four technology divisions</div><h2>One partner for your entire hospitality technology stack.</h2><p>INTHOS brings infrastructure, security, AI and digital platforms together, so every part of your technology works as one.</p></div>
+<div class="section-head"><div class="kicker">Four technology divisions</div><h2>Connecting IT Infrastructure, Cybersecurity and AI to Transform Hospitality.</h2><p>One partner for your entire hospitality technology stack. INTHOS brings infrastructure, security, AI and digital platforms together, so every part of your technology works as one.</p></div>
 <div class="grid g4">${homeDivisions}</div></div></section>
 
 <section class="block bg-cloud"><div class="container">
@@ -99,7 +99,7 @@ const homeBody = `<section class="hero"><div class="hero-bg">${heroArt}</div><di
 <div class="grid g3">${featured}</div></div></section>
 
 <section class="block bg-navy"><div class="container">
-<div class="section-head"><div class="kicker">Why choose INTHOS</div><h2>Technology expertise with hospitality understanding.</h2></div>
+<div class="section-head"><div class="kicker">Why choose INTHOS</div><h2>Empowering Hospitality Businesses Through Intelligent Technology.</h2></div>
 <div class="grid g3" style="gap:36px">${why}</div></div></section>
 
 <section class="block"><div class="container">
@@ -127,24 +127,25 @@ ${contactSection({ h: "Let's start a conversation.", p: 'Tell us about your prop
 
 write('/', page({
   path: '/',
-  title: 'INTHOS | Hotel IT, Cybersecurity & AI Solutions in Bali',
-  description: 'INTHOS provides IT services, cybersecurity, AI automation and digital platforms for hotels, resorts, villas, restaurants and hospitality groups in Bali, Indonesia.',
+  title: 'INTHOS | Hospitality Technology Solutions: IT, Cybersecurity & AI',
+  description: 'INTHOS is your hospitality technology partner: hotel IT services, hospitality cybersecurity and AI automation for hotels, resorts, villas and hotel groups worldwide.',
   body: homeBody,
   schema: [
     { '@type': 'WebSite', '@id': site.url + '/#website', url: site.url + '/', name: 'INTHOS', publisher: { '@id': site.url + '/#organization' } },
-    { '@type': 'ProfessionalService', '@id': site.url + '/#localbusiness', name: 'INTHOS', url: site.url + '/', email: site.email, parentOrganization: { '@id': site.url + '/#organization' }, address: { '@type': 'PostalAddress', addressRegion: 'Bali', addressCountry: 'ID' }, areaServed: [{ '@type': 'AdministrativeArea', name: 'Bali' }, { '@type': 'Country', name: 'Indonesia' }], description: 'Hospitality IT services, cybersecurity, AI automation and digital platforms for hotels, villas and resorts.' },
+    { '@type': 'ProfessionalService', '@id': site.url + '/#localbusiness', name: 'INTHOS', url: site.url + '/', email: site.email, parentOrganization: { '@id': site.url + '/#organization' }, address: { '@type': 'PostalAddress', addressRegion: 'Bali', addressCountry: 'ID' }, description: 'Hospitality technology, cybersecurity and AI solutions. Headquartered in Bali, Indonesia.' },
   ],
 }));
 
 /* ---------- Divisions, solutions ---------- */
 divisionPages.forEach((d) => write(d.path, landing(d)));
 solutionPages.forEach((d) => write(d.path, landing(d)));
+locationPages.forEach((d) => write(d.path, landing(d)));
 
 /* ---------- Solutions index ---------- */
 {
   const h = pageHero({ trail: [['/solutions/', 'Solutions']], kicker: 'Solutions', h1: 'Hospitality technology solutions.', lead: 'Find the right solution for your hotel, villa, restaurant or hospitality group.' });
   const body = h.html + `<section class="block"><div class="container"><div class="grid g3">${solutionLinks.map(([href, t, s]) => `<a class="card" href="${href}" style="text-decoration:none"><h3>${t}</h3><p>${s}</p><span class="link-arrow">Learn more</span></a>`).join('')}</div></div></section>` + ctaBand();
-  write('/solutions/', page({ path: '/solutions/', title: 'Hospitality Technology Solutions | Hotels, Villas & Groups | INTHOS', description: 'Explore INTHOS solutions: hotel IT services in Bali, villa IT support, hotel cybersecurity, AI automation, WhatsApp AI, multi-property IT management and technology consulting.', body, schema: [h.schema] }));
+  write('/solutions/', page({ path: '/solutions/', title: 'Hospitality Technology Solutions | Hotels, Villas & Groups | INTHOS', description: 'Explore INTHOS solutions: hotel IT services, villa IT support, hotel cybersecurity, AI automation, WhatsApp AI, multi-property IT management and technology consulting.', body, schema: [h.schema] }));
 }
 
 /* ---------- Services & packages ---------- */
@@ -208,7 +209,7 @@ function useCaseCard([k, who, t, p, items]) {
   const h = pageHero({ trail: [['/contact/', 'Contact']], kicker: 'Contact', h1: 'Talk to the INTHOS team.', lead: 'Request an assessment, a consultation, a WhatsApp AI demo or a quotation. We will reply to arrange a conversation.' });
   const body = h.html + contactSection({ id: 'contact', h: 'Send us an enquiry.', p: 'A few details help us prepare. Only the fields marked as required are needed.' }).replace('<section class="block bg-cloud"', '<section class="block"') +
 `<script>(function(){var q=new URLSearchParams(location.search),s=q.get('service'),p=q.get('package'),f=document.getElementById('contact-form');if(!f)return;if(s){var o=[].find.call(f.service.options,function(x){return x.text===s});if(o)f.service.value=o.text;}if(p){f.message.value='I am interested in the '+p+' package.\\n\\n';}})();</script>`;
-  write('/contact/', page({ path: '/contact/', title: 'Contact INTHOS | Hospitality IT, Security & AI in Bali', description: 'Contact INTHOS for hotel IT services, cybersecurity, AI automation and digital platforms in Bali. Request an assessment, consultation, demo or quotation.', body, schema: [h.schema, { '@type': 'ContactPage', url: abs('/contact/'), about: { '@id': site.url + '/#organization' } }] }));
+  write('/contact/', page({ path: '/contact/', title: 'Contact INTHOS | Hospitality Technology, Cybersecurity & AI', description: 'Contact INTHOS for hotel IT services, cybersecurity, AI automation and digital platforms for hospitality businesses. Request an assessment, consultation, demo or quotation.', body, schema: [h.schema, { '@type': 'ContactPage', url: abs('/contact/'), about: { '@id': site.url + '/#organization' } }] }));
 }
 
 /* ---------- Insights ---------- */
@@ -223,7 +224,7 @@ articles.forEach((a) => {
   const others = articles.filter((x) => x.slug !== a.slug && x.topic === a.topic).concat(articles.filter((x) => x.topic !== a.topic)).slice(0, 3);
   const body = h.html + `<section class="block"><div class="container layout-side">
 <article class="prose">${a.body}
-<h2>How INTHOS can help</h2><p>INTHOS works with hotels, villas, restaurants and hospitality groups in Bali on exactly these topics. Related services:</p>
+<h2>How INTHOS can help</h2><p>INTHOS works with hotels, resorts, villas and hospitality groups on exactly these topics. Related services:</p>
 <ul>${a.links.map(([href, t]) => `<li><a href="${href}">${t}</a></li>`).join('')}</ul>
 <div class="callout"><p><b>Want a practical view of your own property?</b> <a href="/contact/">Talk to our team</a> about an assessment or consultation.</p></div>
 </article>
@@ -250,7 +251,7 @@ ${urls.map((u) => `  <url><loc>${abs(u)}</loc><lastmod>${site.lastmod}</lastmod>
 writeFileSync(join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /_src/\n\nSitemap: ${site.url}/sitemap.xml\n`);
 writeFileSync(join(ROOT, 'llms.txt'), `# INTHOS: Intelligence for Hospitality
 
-> INTHOS is a hospitality technology and AI partner based in Bali, Indonesia. It provides integrated IT infrastructure, cybersecurity, AI automation and digital platforms for hotels, resorts, villas, restaurants and hospitality groups.
+> INTHOS is an international hospitality technology partner, headquartered in Bali, Indonesia. It provides integrated IT infrastructure, cybersecurity, AI automation and digital platforms for hotels, resorts, villas, restaurants and hospitality groups.
 
 ## Divisions
 ${divisionPages.map((d) => `- [${divisions.find((x) => x.key === d.division).name}](${abs(d.path)}): ${d.description}`).join('\n')}

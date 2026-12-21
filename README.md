@@ -57,13 +57,19 @@ Spam protection: hidden honeypot field, minimum fill time, origin check, link li
 
 | v1 URL | v2 URL |
 | --- | --- |
-| `/hotel-it-services-bali/` | `/solutions/it-services-for-hotels-bali/` |
+| `/hotel-it-services-bali/`, `/solutions/it-services-for-hotels-bali/` | `/solutions/hotel-it-services/` |
 | `/hotel-cybersecurity-bali/` | `/solutions/cybersecurity-for-hotels/` |
 | `/hotel-ai-automation/` | `/solutions/ai-automation-for-hotels/` |
 | `/hospitality-technology-solutions/` | `/solutions/` |
-| `/villa-it-management/` | `/solutions/it-support-for-villas-bali/` |
+| `/villa-it-management/`, `/solutions/it-support-for-villas-bali/` | `/solutions/villa-it-support/` |
 | `/*.html` duplicates | clean URLs |
-| `/it-assessment-audit-bali/` | unchanged |
+| `/it-assessment-audit-bali/` | `/solutions/it-assessment-audit/` |
+
+## Brand positioning
+
+INTHOS is an international hospitality technology partner ("Your Hospitality Technology Partner."), with Bali as its first commercial market.
+Bali appears only in headquarters and contact details, on-site service availability and the regional page `/locations/bali/`.
+Corporate pages, SEO titles and articles use globally relevant wording. Do not add claims about international offices, clients or coverage without evidence.
 
 ## Content that needs business verification
 

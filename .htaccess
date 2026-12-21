@@ -3,13 +3,16 @@ Options -Indexes
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
 
-# --- Permanent redirects from v1 URLs ---
-RedirectMatch 301 ^/villa-it-management/?$ https://inthos.id/solutions/it-support-for-villas-bali/
-RedirectMatch 301 ^/hotel-it-services-bali(/|\.html)?$ https://inthos.id/solutions/it-services-for-hotels-bali/
+# --- Permanent redirects (v1 and pre-global URLs) ---
+RedirectMatch 301 ^/villa-it-management/?$ https://inthos.id/solutions/villa-it-support/
+RedirectMatch 301 ^/hotel-it-services-bali(/|\.html)?$ https://inthos.id/solutions/hotel-it-services/
 RedirectMatch 301 ^/hotel-cybersecurity-bali(/|\.html)?$ https://inthos.id/solutions/cybersecurity-for-hotels/
 RedirectMatch 301 ^/hotel-ai-automation(/|\.html)?$ https://inthos.id/solutions/ai-automation-for-hotels/
 RedirectMatch 301 ^/hospitality-technology-solutions(/|\.html)?$ https://inthos.id/solutions/
-RedirectMatch 301 ^/it-assessment-audit-bali\.html$ https://inthos.id/it-assessment-audit-bali/
+RedirectMatch 301 ^/it-assessment-audit-bali(/|\.html)?$ https://inthos.id/solutions/it-assessment-audit/
+RedirectMatch 301 ^/solutions/it-services-for-hotels-bali/?$ https://inthos.id/solutions/hotel-it-services/
+RedirectMatch 301 ^/solutions/it-support-for-villas-bali/?$ https://inthos.id/solutions/villa-it-support/
+RedirectMatch 301 ^/insights/why-hotels-in-bali-need-strong-it-infrastructure/?$ https://inthos.id/insights/why-hotels-need-strong-it-infrastructure/
 RedirectMatch 301 ^/README-(INTHOS-DEPLOYMENT|LANDING-PAGES)\.txt$ https://inthos.id/
 
 # --- Private files ---
@@ -27,6 +30,9 @@ RedirectMatch 404 ^/(_src|\.git|\.github)(/|$)
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
   Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" env=HTTPS
+  <FilesMatch "\.(html|php)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
   <FilesMatch "\.(css|js|svg|png|jpg|webp|woff2)$">
     Header set Cache-Control "public, max-age=2592000"
   </FilesMatch>

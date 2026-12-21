@@ -1,22 +1,22 @@
 # INTHOS: Intelligence for Hospitality
 
-> INTHOS is a hospitality technology and AI partner based in Bali, Indonesia. It provides integrated IT infrastructure, cybersecurity, AI automation and digital platforms for hotels, resorts, villas, restaurants and hospitality groups.
+> INTHOS is an international hospitality technology partner, headquartered in Bali, Indonesia. It provides integrated IT infrastructure, cybersecurity, AI automation and digital platforms for hotels, resorts, villas, restaurants and hospitality groups.
 
 ## Divisions
-- [INTHOS IT](https://inthos.id/inthos-it/): Managed IT services, hotel IT outsourcing, enterprise Wi-Fi, networks, servers, Microsoft 365 and PMS/POS integration for hotels, resorts and villas in Bali.
+- [INTHOS IT](https://inthos.id/inthos-it/): Managed IT services, hotel IT outsourcing, enterprise Wi-Fi, networks, servers, Microsoft 365 and PMS/POS integration for hotels, resorts, villas and hotel groups.
 - [INTHOS SECURE](https://inthos.id/inthos-secure/): Cybersecurity assessments, Microsoft 365 and Entra ID security, endpoint protection, firewalls, network segmentation and security awareness for hospitality businesses.
-- [INTHOS AI](https://inthos.id/inthos-ai/): WhatsApp AI guest assistants, AI reservation and sales assistants, n8n workflow automation and custom AI agents for hotels, villas and hospitality groups in Bali.
+- [INTHOS AI](https://inthos.id/inthos-ai/): WhatsApp AI guest assistants, AI reservation and sales assistants, n8n workflow automation and custom AI agents for hotels, resorts, villas and hospitality groups.
 - [INTHOS OS](https://inthos.id/inthos-os/): Hotel websites, direct booking platforms, PMS, POS, channel manager and CRM integration, dashboards and custom hospitality applications from INTHOS OS.
 
 ## Solutions
-- [IT services for hotels and resorts in Bali](https://inthos.id/solutions/it-services-for-hotels-bali/)
-- [IT support for villas and private estates in Bali](https://inthos.id/solutions/it-support-for-villas-bali/)
+- [Hotel IT services and hospitality IT infrastructure](https://inthos.id/solutions/hotel-it-services/)
+- [IT support for luxury villas and private estates](https://inthos.id/solutions/villa-it-support/)
 - [Cybersecurity for hotels and hospitality businesses](https://inthos.id/solutions/cybersecurity-for-hotels/)
 - [AI automation for hotels that your team can trust](https://inthos.id/solutions/ai-automation-for-hotels/)
 - [WhatsApp AI for villas: answer every guest, any time](https://inthos.id/solutions/whatsapp-ai-for-villas/)
 - [Multi-property IT management for hospitality groups](https://inthos.id/solutions/multi-property-it-management/)
 - [Hospitality technology consulting for owners and operators](https://inthos.id/solutions/hospitality-technology-consulting/)
-- [Know where your IT stands. Make better technology decisions](https://inthos.id/it-assessment-audit-bali/)
+- [Know where your IT stands. Make better technology decisions](https://inthos.id/solutions/it-assessment-audit/)
 
 ## Other pages
 - [Services & Packages](https://inthos.id/services/): indicative packages, pricing by quotation
