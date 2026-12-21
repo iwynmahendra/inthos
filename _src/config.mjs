@@ -9,7 +9,7 @@ export const site = {
   // WhatsApp number in international format, digits only (e.g. 62812...). Empty = WhatsApp buttons hidden.
   whatsapp: '628123867236',
   // Set true only once INTHOS confirms the initial IT assessment is offered free of charge.
-  freeAssessment: false,
+  freeAssessment: true,
   location: 'Bali, Indonesia',
   lastmod: '2026-12-21',
 };

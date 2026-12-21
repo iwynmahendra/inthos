@@ -42,8 +42,8 @@ Before the first Git deployment, the mail config must live **outside** `public_h
 | Setting | Where | Status |
 | --- | --- | --- |
 | SMTP mailbox `inquiry@inthos.id` | `~/inthos-private/contact-config.php` on the server | Existing v1 credentials, never committed |
-| WhatsApp number | `_src/config.mjs` → `whatsapp` | **Empty until confirmed.** All WhatsApp buttons appear automatically once set. |
-| Free IT assessment | `_src/config.mjs` → `freeAssessment` | `false`: buttons say "Request an IT Assessment". Set `true` only if it is free. |
+| WhatsApp number | `_src/config.mjs` → `whatsapp` | +62 812-3867-236 (confirmed) |
+| Free IT assessment | `_src/config.mjs` → `freeAssessment` | `true` (confirmed free): buttons say "Get a Free IT Assessment". |
 | Google Fonts (Inter, Sora) | `_src/layout.mjs` | Loaded from fonts.googleapis.com |
 
 No API keys are used by the website.
@@ -67,7 +67,7 @@ Spam protection: hidden honeypot field, minimum fill time, origin check, link li
 
 ## Content that needs business verification
 
-- WhatsApp number and whether the IT assessment is free.
+- WhatsApp number and free IT assessment: confirmed 2026-12-21.
 - On-site support coverage in Bali and any wider Indonesia coverage.
 - Fortinet and Microsoft capabilities: the site describes services only. Add partner or certification badges only with evidence.
 - Use cases are labelled *illustrative*. Replace with verified case studies only with client approval.
